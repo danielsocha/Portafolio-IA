@@ -1,0 +1,9 @@
+date,region,metric,value
+2025-01-01,NA,leads,120
+2025-01-01,NA,conversions,18
+2025-01-01,EU,leads,90
+2025-01-01,EU,conversions,12
+2025-02-01,NA,leads,140
+2025-02-01,NA,conversions,22
+2025-02-01,EU,leads,95
+2025-02-01,EU,conversions,14

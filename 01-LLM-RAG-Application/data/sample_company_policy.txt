@@ -1,0 +1,4 @@
+Acme Fleet Policy (Sample)
+- Preventive maintenance must be logged within 24 hours.
+- Tires must be inspected every 10,000 miles.
+- Any safety incident must be reported immediately to the operations team.
