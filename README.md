@@ -1,9 +1,8 @@
-# AI Engineer – Full Stack Portfolio (Daniel F. Socha)
+# 
 
 Hi, I'm **Daniel Socha**, an **AI Engineer / Applied Data Scientist** focused on building **end-to-end AI systems**: from **data pipelines** and **ML/LLM applications** to **APIs, dashboards, and production-ready deployments**.
 
-- **LinkedIn:** https://www.linkedin.com/in/daniel-socha-56377a220/
-- **GitHub:** https://github.com/danielsocha/Portafolio
+
 
 ## What I build
 - **LLM / RAG applications** (document Q&A, embeddings, retrieval)
